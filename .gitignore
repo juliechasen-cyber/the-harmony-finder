@@ -1,0 +1,4 @@
+# Voice recordings and finished mixes stay on this Mac, out of git
+01_record/output/*
+02_harmonize/output/*
+!.gitkeep
