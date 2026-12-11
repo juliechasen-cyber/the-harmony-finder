@@ -19,4 +19,4 @@ Last updated 2026-12-11
 ## To republish
 Edit `_app/src/`, run `node _app/src/test.mjs`, then `python3 _app/build.py`, then publish `harmony-finder.html` as index.html. The artifact is public, so the publish must pass shared_live "public" and artifact_title "Harmony finder".
 
-Nothing here is committed to git yet.
+On GitHub (private): https://github.com/juliechasen-cyber/the-harmony-finder. This folder is its own git repo, separate from the workspace repo. Push changes from here.
